@@ -1,0 +1,21 @@
+{
+    "name": "transom/craft-behold",
+    "description": "Behold.so Instagram feed integration for Craft CMS",
+    "type": "craft-plugin",
+    "version": "1.0.0-dev",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "craftcms/cms": "^5.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Behold\\": "src/"
+        }
+    },
+    "extra": {
+        "class": "Behold\\Plugin",
+        "handle": "behold",
+        "name": "Behold"
+    }
+}
